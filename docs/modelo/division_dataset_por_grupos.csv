@@ -1,0 +1,142 @@
+clase,archivo,ruta,fecha_hora,grupo_captura,split
+sano,IMG_20260103_150758.jpg,/content/drive/MyDrive/Sigatoka_Proyecto/fotos_originales/sano/IMG_20260103_150758.jpg,2026-01-03 15:07:58,sano_grupo_001,train
+sano,IMG_20260103_150804.jpg,/content/drive/MyDrive/Sigatoka_Proyecto/fotos_originales/sano/IMG_20260103_150804.jpg,2026-01-03 15:08:04,sano_grupo_001,train
+sano,IMG_20260103_150811.jpg,/content/drive/MyDrive/Sigatoka_Proyecto/fotos_originales/sano/IMG_20260103_150811.jpg,2026-01-03 15:08:11,sano_grupo_001,train
+sano,IMG_20260103_150830.jpg,/content/drive/MyDrive/Sigatoka_Proyecto/fotos_originales/sano/IMG_20260103_150830.jpg,2026-01-03 15:08:30,sano_grupo_001,train
+sano,IMG_20260103_150835.jpg,/content/drive/MyDrive/Sigatoka_Proyecto/fotos_originales/sano/IMG_20260103_150835.jpg,2026-01-03 15:08:35,sano_grupo_001,train
+sano,IMG_20260103_150843.jpg,/content/drive/MyDrive/Sigatoka_Proyecto/fotos_originales/sano/IMG_20260103_150843.jpg,2026-01-03 15:08:43,sano_grupo_001,train
+sano,IMG_20260103_151303.jpg,/content/drive/MyDrive/Sigatoka_Proyecto/fotos_originales/sano/IMG_20260103_151303.jpg,2026-01-03 15:13:03,sano_grupo_002,test
+sano,IMG_20260103_151308.jpg,/content/drive/MyDrive/Sigatoka_Proyecto/fotos_originales/sano/IMG_20260103_151308.jpg,2026-01-03 15:13:08,sano_grupo_002,test
+sano,IMG_20260103_152707.jpg,/content/drive/MyDrive/Sigatoka_Proyecto/fotos_originales/sano/IMG_20260103_152707.jpg,2026-01-03 15:27:07,sano_grupo_003,train
+sano,IMG_20260103_152712.jpg,/content/drive/MyDrive/Sigatoka_Proyecto/fotos_originales/sano/IMG_20260103_152712.jpg,2026-01-03 15:27:12,sano_grupo_003,train
+sano,IMG_20260103_152729.jpg,/content/drive/MyDrive/Sigatoka_Proyecto/fotos_originales/sano/IMG_20260103_152729.jpg,2026-01-03 15:27:29,sano_grupo_003,train
+sano,IMG_20260103_152733.jpg,/content/drive/MyDrive/Sigatoka_Proyecto/fotos_originales/sano/IMG_20260103_152733.jpg,2026-01-03 15:27:33,sano_grupo_003,train
+sano,IMG_20260103_152741.jpg,/content/drive/MyDrive/Sigatoka_Proyecto/fotos_originales/sano/IMG_20260103_152741.jpg,2026-01-03 15:27:41,sano_grupo_003,train
+sano,IMG_20260103_152747.jpg,/content/drive/MyDrive/Sigatoka_Proyecto/fotos_originales/sano/IMG_20260103_152747.jpg,2026-01-03 15:27:47,sano_grupo_003,train
+sano,IMG_20260103_152752.jpg,/content/drive/MyDrive/Sigatoka_Proyecto/fotos_originales/sano/IMG_20260103_152752.jpg,2026-01-03 15:27:52,sano_grupo_003,train
+sano,IMG_20260103_152804.jpg,/content/drive/MyDrive/Sigatoka_Proyecto/fotos_originales/sano/IMG_20260103_152804.jpg,2026-01-03 15:28:04,sano_grupo_003,train
+sano,IMG_20260103_152809.jpg,/content/drive/MyDrive/Sigatoka_Proyecto/fotos_originales/sano/IMG_20260103_152809.jpg,2026-01-03 15:28:09,sano_grupo_003,train
+sano,IMG_20260103_152813.jpg,/content/drive/MyDrive/Sigatoka_Proyecto/fotos_originales/sano/IMG_20260103_152813.jpg,2026-01-03 15:28:13,sano_grupo_003,train
+sano,IMG_20260103_152819.jpg,/content/drive/MyDrive/Sigatoka_Proyecto/fotos_originales/sano/IMG_20260103_152819.jpg,2026-01-03 15:28:19,sano_grupo_003,train
+sano,IMG_20260103_152823.jpg,/content/drive/MyDrive/Sigatoka_Proyecto/fotos_originales/sano/IMG_20260103_152823.jpg,2026-01-03 15:28:23,sano_grupo_003,train
+sano,IMG_20260103_152949.jpg,/content/drive/MyDrive/Sigatoka_Proyecto/fotos_originales/sano/IMG_20260103_152949.jpg,2026-01-03 15:29:49,sano_grupo_004,train
+sano,IMG_20260103_152955.jpg,/content/drive/MyDrive/Sigatoka_Proyecto/fotos_originales/sano/IMG_20260103_152955.jpg,2026-01-03 15:29:55,sano_grupo_004,train
+sano,IMG_20260103_153005.jpg,/content/drive/MyDrive/Sigatoka_Proyecto/fotos_originales/sano/IMG_20260103_153005.jpg,2026-01-03 15:30:05,sano_grupo_004,train
+sano,IMG_20260103_153244.jpg,/content/drive/MyDrive/Sigatoka_Proyecto/fotos_originales/sano/IMG_20260103_153244.jpg,2026-01-03 15:32:44,sano_grupo_005,val
+sano,IMG_20260103_153247.jpg,/content/drive/MyDrive/Sigatoka_Proyecto/fotos_originales/sano/IMG_20260103_153247.jpg,2026-01-03 15:32:47,sano_grupo_005,val
+sano,IMG_20260103_153250.jpg,/content/drive/MyDrive/Sigatoka_Proyecto/fotos_originales/sano/IMG_20260103_153250.jpg,2026-01-03 15:32:50,sano_grupo_005,val
+sano,IMG_20260104_101414.jpg,/content/drive/MyDrive/Sigatoka_Proyecto/fotos_originales/sano/IMG_20260104_101414.jpg,2026-01-04 10:14:14,sano_grupo_006,train
+sano,IMG_20260104_101444.jpg,/content/drive/MyDrive/Sigatoka_Proyecto/fotos_originales/sano/IMG_20260104_101444.jpg,2026-01-04 10:14:44,sano_grupo_006,train
+sano,IMG_20260104_101449.jpg,/content/drive/MyDrive/Sigatoka_Proyecto/fotos_originales/sano/IMG_20260104_101449.jpg,2026-01-04 10:14:49,sano_grupo_006,train
+sano,IMG_20260104_101456.jpg,/content/drive/MyDrive/Sigatoka_Proyecto/fotos_originales/sano/IMG_20260104_101456.jpg,2026-01-04 10:14:56,sano_grupo_006,train
+sano,IMG_20260104_102521.jpg,/content/drive/MyDrive/Sigatoka_Proyecto/fotos_originales/sano/IMG_20260104_102521.jpg,2026-01-04 10:25:21,sano_grupo_007,train
+sano,IMG_20260104_102525.jpg,/content/drive/MyDrive/Sigatoka_Proyecto/fotos_originales/sano/IMG_20260104_102525.jpg,2026-01-04 10:25:25,sano_grupo_007,train
+sano,IMG_20260104_102530.jpg,/content/drive/MyDrive/Sigatoka_Proyecto/fotos_originales/sano/IMG_20260104_102530.jpg,2026-01-04 10:25:30,sano_grupo_007,train
+sano,IMG_20260104_103207.jpg,/content/drive/MyDrive/Sigatoka_Proyecto/fotos_originales/sano/IMG_20260104_103207.jpg,2026-01-04 10:32:07,sano_grupo_008,train
+sano,IMG_20260104_103218.jpg,/content/drive/MyDrive/Sigatoka_Proyecto/fotos_originales/sano/IMG_20260104_103218.jpg,2026-01-04 10:32:18,sano_grupo_008,train
+sano,IMG_20260104_103223.jpg,/content/drive/MyDrive/Sigatoka_Proyecto/fotos_originales/sano/IMG_20260104_103223.jpg,2026-01-04 10:32:23,sano_grupo_008,train
+sano,IMG_20260104_103722.jpg,/content/drive/MyDrive/Sigatoka_Proyecto/fotos_originales/sano/IMG_20260104_103722.jpg,2026-01-04 10:37:22,sano_grupo_009,test
+sano,IMG_20260104_103725.jpg,/content/drive/MyDrive/Sigatoka_Proyecto/fotos_originales/sano/IMG_20260104_103725.jpg,2026-01-04 10:37:25,sano_grupo_009,test
+sano,IMG_20260104_103727.jpg,/content/drive/MyDrive/Sigatoka_Proyecto/fotos_originales/sano/IMG_20260104_103727.jpg,2026-01-04 10:37:27,sano_grupo_009,test
+sano,IMG_20260104_103802.jpg,/content/drive/MyDrive/Sigatoka_Proyecto/fotos_originales/sano/IMG_20260104_103802.jpg,2026-01-04 10:38:02,sano_grupo_010,val
+sano,IMG_20260104_103805.jpg,/content/drive/MyDrive/Sigatoka_Proyecto/fotos_originales/sano/IMG_20260104_103805.jpg,2026-01-04 10:38:05,sano_grupo_010,val
+sano,IMG_20260104_103808.jpg,/content/drive/MyDrive/Sigatoka_Proyecto/fotos_originales/sano/IMG_20260104_103808.jpg,2026-01-04 10:38:08,sano_grupo_010,val
+sigatoka_moderada,IMG_20260103_150907.jpg,/content/drive/MyDrive/Sigatoka_Proyecto/fotos_originales/sigatoka_moderada/IMG_20260103_150907.jpg,2026-01-03 15:09:07,sigatoka_moderada_grupo_011,test
+sigatoka_moderada,IMG_20260103_150913.jpg,/content/drive/MyDrive/Sigatoka_Proyecto/fotos_originales/sigatoka_moderada/IMG_20260103_150913.jpg,2026-01-03 15:09:13,sigatoka_moderada_grupo_011,test
+sigatoka_moderada,IMG_20260103_150919.jpg,/content/drive/MyDrive/Sigatoka_Proyecto/fotos_originales/sigatoka_moderada/IMG_20260103_150919.jpg,2026-01-03 15:09:19,sigatoka_moderada_grupo_011,test
+sigatoka_moderada,IMG_20260103_150950.jpg,/content/drive/MyDrive/Sigatoka_Proyecto/fotos_originales/sigatoka_moderada/IMG_20260103_150950.jpg,2026-01-03 15:09:50,sigatoka_moderada_grupo_012,train
+sigatoka_moderada,IMG_20260103_150957.jpg,/content/drive/MyDrive/Sigatoka_Proyecto/fotos_originales/sigatoka_moderada/IMG_20260103_150957.jpg,2026-01-03 15:09:57,sigatoka_moderada_grupo_012,train
+sigatoka_moderada,IMG_20260103_151003.jpg,/content/drive/MyDrive/Sigatoka_Proyecto/fotos_originales/sigatoka_moderada/IMG_20260103_151003.jpg,2026-01-03 15:10:03,sigatoka_moderada_grupo_012,train
+sigatoka_moderada,Copia de IMG_20260103_151113.jpg,/content/drive/MyDrive/Sigatoka_Proyecto/fotos_originales/sigatoka_moderada/Copia de IMG_20260103_151113.jpg,2026-01-03 15:11:13,sigatoka_moderada_grupo_013,train
+sigatoka_moderada,Copia de IMG_20260103_151118.jpg,/content/drive/MyDrive/Sigatoka_Proyecto/fotos_originales/sigatoka_moderada/Copia de IMG_20260103_151118.jpg,2026-01-03 15:11:18,sigatoka_moderada_grupo_013,train
+sigatoka_moderada,Copia de IMG_20260103_151122.jpg,/content/drive/MyDrive/Sigatoka_Proyecto/fotos_originales/sigatoka_moderada/Copia de IMG_20260103_151122.jpg,2026-01-03 15:11:22,sigatoka_moderada_grupo_013,train
+sigatoka_moderada,IMG_20260103_151150.jpg,/content/drive/MyDrive/Sigatoka_Proyecto/fotos_originales/sigatoka_moderada/IMG_20260103_151150.jpg,2026-01-03 15:11:50,sigatoka_moderada_grupo_013,train
+sigatoka_moderada,IMG_20260103_151159.jpg,/content/drive/MyDrive/Sigatoka_Proyecto/fotos_originales/sigatoka_moderada/IMG_20260103_151159.jpg,2026-01-03 15:11:59,sigatoka_moderada_grupo_013,train
+sigatoka_moderada,IMG_20260103_151204.jpg,/content/drive/MyDrive/Sigatoka_Proyecto/fotos_originales/sigatoka_moderada/IMG_20260103_151204.jpg,2026-01-03 15:12:04,sigatoka_moderada_grupo_013,train
+sigatoka_moderada,Copia de IMG_20260103_151236.jpg,/content/drive/MyDrive/Sigatoka_Proyecto/fotos_originales/sigatoka_moderada/Copia de IMG_20260103_151236.jpg,2026-01-03 15:12:36,sigatoka_moderada_grupo_014,val
+sigatoka_moderada,Copia de IMG_20260103_151243.jpg,/content/drive/MyDrive/Sigatoka_Proyecto/fotos_originales/sigatoka_moderada/Copia de IMG_20260103_151243.jpg,2026-01-03 15:12:43,sigatoka_moderada_grupo_014,val
+sigatoka_moderada,Copia de IMG_20260103_151251.jpg,/content/drive/MyDrive/Sigatoka_Proyecto/fotos_originales/sigatoka_moderada/Copia de IMG_20260103_151251.jpg,2026-01-03 15:12:51,sigatoka_moderada_grupo_014,val
+sigatoka_moderada,IMG_20260103_151320.jpg,/content/drive/MyDrive/Sigatoka_Proyecto/fotos_originales/sigatoka_moderada/IMG_20260103_151320.jpg,2026-01-03 15:13:20,sigatoka_moderada_grupo_014,val
+sigatoka_moderada,IMG_20260103_151326.jpg,/content/drive/MyDrive/Sigatoka_Proyecto/fotos_originales/sigatoka_moderada/IMG_20260103_151326.jpg,2026-01-03 15:13:26,sigatoka_moderada_grupo_014,val
+sigatoka_moderada,IMG_20260103_151330.jpg,/content/drive/MyDrive/Sigatoka_Proyecto/fotos_originales/sigatoka_moderada/IMG_20260103_151330.jpg,2026-01-03 15:13:30,sigatoka_moderada_grupo_014,val
+sigatoka_moderada,Copia de IMG_20260103_151403.jpg,/content/drive/MyDrive/Sigatoka_Proyecto/fotos_originales/sigatoka_moderada/Copia de IMG_20260103_151403.jpg,2026-01-03 15:14:03,sigatoka_moderada_grupo_015,train
+sigatoka_moderada,Copia de IMG_20260103_151412.jpg,/content/drive/MyDrive/Sigatoka_Proyecto/fotos_originales/sigatoka_moderada/Copia de IMG_20260103_151412.jpg,2026-01-03 15:14:12,sigatoka_moderada_grupo_015,train
+sigatoka_moderada,Copia de IMG_20260103_151419.jpg,/content/drive/MyDrive/Sigatoka_Proyecto/fotos_originales/sigatoka_moderada/Copia de IMG_20260103_151419.jpg,2026-01-03 15:14:19,sigatoka_moderada_grupo_015,train
+sigatoka_moderada,IMG_20260103_153057.jpg,/content/drive/MyDrive/Sigatoka_Proyecto/fotos_originales/sigatoka_moderada/IMG_20260103_153057.jpg,2026-01-03 15:30:57,sigatoka_moderada_grupo_016,train
+sigatoka_moderada,IMG_20260103_153103.jpg,/content/drive/MyDrive/Sigatoka_Proyecto/fotos_originales/sigatoka_moderada/IMG_20260103_153103.jpg,2026-01-03 15:31:03,sigatoka_moderada_grupo_016,train
+sigatoka_moderada,IMG_20260103_153108.jpg,/content/drive/MyDrive/Sigatoka_Proyecto/fotos_originales/sigatoka_moderada/IMG_20260103_153108.jpg,2026-01-03 15:31:08,sigatoka_moderada_grupo_016,train
+sigatoka_moderada,IMG_20260103_153220.jpg,/content/drive/MyDrive/Sigatoka_Proyecto/fotos_originales/sigatoka_moderada/IMG_20260103_153220.jpg,2026-01-03 15:32:20,sigatoka_moderada_grupo_017,val
+sigatoka_moderada,IMG_20260103_153225.jpg,/content/drive/MyDrive/Sigatoka_Proyecto/fotos_originales/sigatoka_moderada/IMG_20260103_153225.jpg,2026-01-03 15:32:25,sigatoka_moderada_grupo_017,val
+sigatoka_moderada,IMG_20260103_153228.jpg,/content/drive/MyDrive/Sigatoka_Proyecto/fotos_originales/sigatoka_moderada/IMG_20260103_153228.jpg,2026-01-03 15:32:28,sigatoka_moderada_grupo_017,val
+sigatoka_moderada,IMG_20260103_153233.jpg,/content/drive/MyDrive/Sigatoka_Proyecto/fotos_originales/sigatoka_moderada/IMG_20260103_153233.jpg,2026-01-03 15:32:33,sigatoka_moderada_grupo_017,val
+sigatoka_moderada,IMG_20260103_153238.jpg,/content/drive/MyDrive/Sigatoka_Proyecto/fotos_originales/sigatoka_moderada/IMG_20260103_153238.jpg,2026-01-03 15:32:38,sigatoka_moderada_grupo_017,val
+sigatoka_moderada,IMG_20260103_153240.jpg,/content/drive/MyDrive/Sigatoka_Proyecto/fotos_originales/sigatoka_moderada/IMG_20260103_153240.jpg,2026-01-03 15:32:40,sigatoka_moderada_grupo_017,val
+sigatoka_moderada,Copia de IMG_20260104_101349.jpg,/content/drive/MyDrive/Sigatoka_Proyecto/fotos_originales/sigatoka_moderada/Copia de IMG_20260104_101349.jpg,2026-01-04 10:13:49,sigatoka_moderada_grupo_018,train
+sigatoka_moderada,Copia de IMG_20260104_101408.jpg,/content/drive/MyDrive/Sigatoka_Proyecto/fotos_originales/sigatoka_moderada/Copia de IMG_20260104_101408.jpg,2026-01-04 10:14:08,sigatoka_moderada_grupo_018,train
+sigatoka_moderada,Copia de IMG_20260104_101711.jpg,/content/drive/MyDrive/Sigatoka_Proyecto/fotos_originales/sigatoka_moderada/Copia de IMG_20260104_101711.jpg,2026-01-04 10:17:11,sigatoka_moderada_grupo_019,train
+sigatoka_moderada,Copia de IMG_20260104_101719.jpg,/content/drive/MyDrive/Sigatoka_Proyecto/fotos_originales/sigatoka_moderada/Copia de IMG_20260104_101719.jpg,2026-01-04 10:17:19,sigatoka_moderada_grupo_019,train
+sigatoka_moderada,Copia de IMG_20260104_101722.jpg,/content/drive/MyDrive/Sigatoka_Proyecto/fotos_originales/sigatoka_moderada/Copia de IMG_20260104_101722.jpg,2026-01-04 10:17:22,sigatoka_moderada_grupo_019,train
+sigatoka_moderada,Copia de IMG_20260104_101734.jpg,/content/drive/MyDrive/Sigatoka_Proyecto/fotos_originales/sigatoka_moderada/Copia de IMG_20260104_101734.jpg,2026-01-04 10:17:34,sigatoka_moderada_grupo_019,train
+sigatoka_moderada,Copia de IMG_20260104_101742.jpg,/content/drive/MyDrive/Sigatoka_Proyecto/fotos_originales/sigatoka_moderada/Copia de IMG_20260104_101742.jpg,2026-01-04 10:17:42,sigatoka_moderada_grupo_019,train
+sigatoka_moderada,Copia de IMG_20260104_101746.jpg,/content/drive/MyDrive/Sigatoka_Proyecto/fotos_originales/sigatoka_moderada/Copia de IMG_20260104_101746.jpg,2026-01-04 10:17:46,sigatoka_moderada_grupo_019,train
+sigatoka_moderada,IMG_20260104_101818.jpg,/content/drive/MyDrive/Sigatoka_Proyecto/fotos_originales/sigatoka_moderada/IMG_20260104_101818.jpg,2026-01-04 10:18:18,sigatoka_moderada_grupo_020,train
+sigatoka_moderada,IMG_20260104_101822.jpg,/content/drive/MyDrive/Sigatoka_Proyecto/fotos_originales/sigatoka_moderada/IMG_20260104_101822.jpg,2026-01-04 10:18:22,sigatoka_moderada_grupo_020,train
+sigatoka_moderada,IMG_20260104_101831.jpg,/content/drive/MyDrive/Sigatoka_Proyecto/fotos_originales/sigatoka_moderada/IMG_20260104_101831.jpg,2026-01-04 10:18:31,sigatoka_moderada_grupo_020,train
+sigatoka_moderada,IMG_20260104_101854.jpg,/content/drive/MyDrive/Sigatoka_Proyecto/fotos_originales/sigatoka_moderada/IMG_20260104_101854.jpg,2026-01-04 10:18:54,sigatoka_moderada_grupo_020,train
+sigatoka_moderada,Copia de IMG_20260104_101930.jpg,/content/drive/MyDrive/Sigatoka_Proyecto/fotos_originales/sigatoka_moderada/Copia de IMG_20260104_101930.jpg,2026-01-04 10:19:30,sigatoka_moderada_grupo_021,train
+sigatoka_moderada,Copia de IMG_20260104_101947.jpg,/content/drive/MyDrive/Sigatoka_Proyecto/fotos_originales/sigatoka_moderada/Copia de IMG_20260104_101947.jpg,2026-01-04 10:19:47,sigatoka_moderada_grupo_021,train
+sigatoka_moderada,Copia de IMG_20260104_101950.jpg,/content/drive/MyDrive/Sigatoka_Proyecto/fotos_originales/sigatoka_moderada/Copia de IMG_20260104_101950.jpg,2026-01-04 10:19:50,sigatoka_moderada_grupo_021,train
+sigatoka_moderada,Copia de IMG_20260104_102623.jpg,/content/drive/MyDrive/Sigatoka_Proyecto/fotos_originales/sigatoka_moderada/Copia de IMG_20260104_102623.jpg,2026-01-04 10:26:23,sigatoka_moderada_grupo_022,train
+sigatoka_moderada,Copia de IMG_20260104_102634.jpg,/content/drive/MyDrive/Sigatoka_Proyecto/fotos_originales/sigatoka_moderada/Copia de IMG_20260104_102634.jpg,2026-01-04 10:26:34,sigatoka_moderada_grupo_022,train
+sigatoka_moderada,Copia de IMG_20260104_102637.jpg,/content/drive/MyDrive/Sigatoka_Proyecto/fotos_originales/sigatoka_moderada/Copia de IMG_20260104_102637.jpg,2026-01-04 10:26:37,sigatoka_moderada_grupo_022,train
+sigatoka_moderada,Copia de IMG_20260104_103001.jpg,/content/drive/MyDrive/Sigatoka_Proyecto/fotos_originales/sigatoka_moderada/Copia de IMG_20260104_103001.jpg,2026-01-04 10:30:01,sigatoka_moderada_grupo_023,train
+sigatoka_moderada,Copia de IMG_20260104_103119.jpg,/content/drive/MyDrive/Sigatoka_Proyecto/fotos_originales/sigatoka_moderada/Copia de IMG_20260104_103119.jpg,2026-01-04 10:31:19,sigatoka_moderada_grupo_024,train
+sigatoka_moderada,Copia de IMG_20260104_103133.jpg,/content/drive/MyDrive/Sigatoka_Proyecto/fotos_originales/sigatoka_moderada/Copia de IMG_20260104_103133.jpg,2026-01-04 10:31:33,sigatoka_moderada_grupo_024,train
+sigatoka_moderada,IMG_20260104_103426.jpg,/content/drive/MyDrive/Sigatoka_Proyecto/fotos_originales/sigatoka_moderada/IMG_20260104_103426.jpg,2026-01-04 10:34:26,sigatoka_moderada_grupo_025,train
+sigatoka_moderada,IMG_20260104_103433.jpg,/content/drive/MyDrive/Sigatoka_Proyecto/fotos_originales/sigatoka_moderada/IMG_20260104_103433.jpg,2026-01-04 10:34:33,sigatoka_moderada_grupo_025,train
+sigatoka_moderada,IMG_20260104_103532.jpg,/content/drive/MyDrive/Sigatoka_Proyecto/fotos_originales/sigatoka_moderada/IMG_20260104_103532.jpg,2026-01-04 10:35:32,sigatoka_moderada_grupo_026,test
+sigatoka_moderada,IMG_20260104_103542.jpg,/content/drive/MyDrive/Sigatoka_Proyecto/fotos_originales/sigatoka_moderada/IMG_20260104_103542.jpg,2026-01-04 10:35:42,sigatoka_moderada_grupo_026,test
+sigatoka_moderada,IMG_20260104_103548.jpg,/content/drive/MyDrive/Sigatoka_Proyecto/fotos_originales/sigatoka_moderada/IMG_20260104_103548.jpg,2026-01-04 10:35:48,sigatoka_moderada_grupo_026,test
+sigatoka_moderada,IMG_20260104_103556.jpg,/content/drive/MyDrive/Sigatoka_Proyecto/fotos_originales/sigatoka_moderada/IMG_20260104_103556.jpg,2026-01-04 10:35:56,sigatoka_moderada_grupo_026,test
+sigatoka_moderada,Copia de IMG_20260104_103733.jpg,/content/drive/MyDrive/Sigatoka_Proyecto/fotos_originales/sigatoka_moderada/Copia de IMG_20260104_103733.jpg,2026-01-04 10:37:33,sigatoka_moderada_grupo_027,train
+sigatoka_moderada,Copia de IMG_20260104_103738.jpg,/content/drive/MyDrive/Sigatoka_Proyecto/fotos_originales/sigatoka_moderada/Copia de IMG_20260104_103738.jpg,2026-01-04 10:37:38,sigatoka_moderada_grupo_027,train
+sigatoka_moderada,Copia de IMG_20260104_103740.jpg,/content/drive/MyDrive/Sigatoka_Proyecto/fotos_originales/sigatoka_moderada/Copia de IMG_20260104_103740.jpg,2026-01-04 10:37:40,sigatoka_moderada_grupo_027,train
+sigatoka_moderada,Copia de IMG_20260104_103852.jpg,/content/drive/MyDrive/Sigatoka_Proyecto/fotos_originales/sigatoka_moderada/Copia de IMG_20260104_103852.jpg,2026-01-04 10:38:52,sigatoka_moderada_grupo_028,test
+sigatoka_moderada,Copia de IMG_20260104_103855.jpg,/content/drive/MyDrive/Sigatoka_Proyecto/fotos_originales/sigatoka_moderada/Copia de IMG_20260104_103855.jpg,2026-01-04 10:38:55,sigatoka_moderada_grupo_028,test
+sigatoka_moderada,Copia de IMG_20260104_103858.jpg,/content/drive/MyDrive/Sigatoka_Proyecto/fotos_originales/sigatoka_moderada/Copia de IMG_20260104_103858.jpg,2026-01-04 10:38:58,sigatoka_moderada_grupo_028,test
+sigatoka_moderada,IMG_20260104_103906.jpg,/content/drive/MyDrive/Sigatoka_Proyecto/fotos_originales/sigatoka_moderada/IMG_20260104_103906.jpg,2026-01-04 10:39:06,sigatoka_moderada_grupo_028,test
+sigatoka_moderada,IMG_20260104_103909.jpg,/content/drive/MyDrive/Sigatoka_Proyecto/fotos_originales/sigatoka_moderada/IMG_20260104_103909.jpg,2026-01-04 10:39:09,sigatoka_moderada_grupo_028,test
+sigatoka_moderada,IMG_20260104_103912.jpg,/content/drive/MyDrive/Sigatoka_Proyecto/fotos_originales/sigatoka_moderada/IMG_20260104_103912.jpg,2026-01-04 10:39:12,sigatoka_moderada_grupo_028,test
+sigatoka_moderada,IMG_20260104_103937.jpg,/content/drive/MyDrive/Sigatoka_Proyecto/fotos_originales/sigatoka_moderada/IMG_20260104_103937.jpg,2026-01-04 10:39:37,sigatoka_moderada_grupo_028,test
+sigatoka_moderada,IMG_20260104_103940.jpg,/content/drive/MyDrive/Sigatoka_Proyecto/fotos_originales/sigatoka_moderada/IMG_20260104_103940.jpg,2026-01-04 10:39:40,sigatoka_moderada_grupo_028,test
+sigatoka_moderada,IMG_20260104_103944.jpg,/content/drive/MyDrive/Sigatoka_Proyecto/fotos_originales/sigatoka_moderada/IMG_20260104_103944.jpg,2026-01-04 10:39:44,sigatoka_moderada_grupo_028,test
+sigatoka_moderada,IMG_20260104_104042.jpg,/content/drive/MyDrive/Sigatoka_Proyecto/fotos_originales/sigatoka_moderada/IMG_20260104_104042.jpg,2026-01-04 10:40:42,sigatoka_moderada_grupo_029,val
+sigatoka_moderada,IMG_20260104_104049.jpg,/content/drive/MyDrive/Sigatoka_Proyecto/fotos_originales/sigatoka_moderada/IMG_20260104_104049.jpg,2026-01-04 10:40:49,sigatoka_moderada_grupo_029,val
+sigatoka_moderada,IMG_20260104_104052.jpg,/content/drive/MyDrive/Sigatoka_Proyecto/fotos_originales/sigatoka_moderada/IMG_20260104_104052.jpg,2026-01-04 10:40:52,sigatoka_moderada_grupo_029,val
+sigatoka_severa,IMG_20260103_151025.jpg,/content/drive/MyDrive/Sigatoka_Proyecto/fotos_originales/sigatoka_severa/IMG_20260103_151025.jpg,2026-01-03 15:10:25,sigatoka_severa_grupo_030,val
+sigatoka_severa,IMG_20260103_151032.jpg,/content/drive/MyDrive/Sigatoka_Proyecto/fotos_originales/sigatoka_severa/IMG_20260103_151032.jpg,2026-01-03 15:10:32,sigatoka_severa_grupo_030,val
+sigatoka_severa,IMG_20260103_151036.jpg,/content/drive/MyDrive/Sigatoka_Proyecto/fotos_originales/sigatoka_severa/IMG_20260103_151036.jpg,2026-01-03 15:10:36,sigatoka_severa_grupo_030,val
+sigatoka_severa,IMG_20260103_153139.jpg,/content/drive/MyDrive/Sigatoka_Proyecto/fotos_originales/sigatoka_severa/IMG_20260103_153139.jpg,2026-01-03 15:31:39,sigatoka_severa_grupo_031,train
+sigatoka_severa,IMG_20260103_153146.jpg,/content/drive/MyDrive/Sigatoka_Proyecto/fotos_originales/sigatoka_severa/IMG_20260103_153146.jpg,2026-01-03 15:31:46,sigatoka_severa_grupo_031,train
+sigatoka_severa,IMG_20260103_153153.jpg,/content/drive/MyDrive/Sigatoka_Proyecto/fotos_originales/sigatoka_severa/IMG_20260103_153153.jpg,2026-01-03 15:31:53,sigatoka_severa_grupo_031,train
+sigatoka_severa,IMG_20260103_153207.jpg,/content/drive/MyDrive/Sigatoka_Proyecto/fotos_originales/sigatoka_severa/IMG_20260103_153207.jpg,2026-01-03 15:32:07,sigatoka_severa_grupo_031,train
+sigatoka_severa,IMG_20260103_153212.jpg,/content/drive/MyDrive/Sigatoka_Proyecto/fotos_originales/sigatoka_severa/IMG_20260103_153212.jpg,2026-01-03 15:32:12,sigatoka_severa_grupo_031,train
+sigatoka_severa,IMG_20260103_153215.jpg,/content/drive/MyDrive/Sigatoka_Proyecto/fotos_originales/sigatoka_severa/IMG_20260103_153215.jpg,2026-01-03 15:32:15,sigatoka_severa_grupo_031,train
+sigatoka_severa,IMG_20260104_101905.jpg,/content/drive/MyDrive/Sigatoka_Proyecto/fotos_originales/sigatoka_severa/IMG_20260104_101905.jpg,2026-01-04 10:19:05,sigatoka_severa_grupo_032,train
+sigatoka_severa,IMG_20260104_101913.jpg,/content/drive/MyDrive/Sigatoka_Proyecto/fotos_originales/sigatoka_severa/IMG_20260104_101913.jpg,2026-01-04 10:19:13,sigatoka_severa_grupo_032,train
+sigatoka_severa,IMG_20260104_101916.jpg,/content/drive/MyDrive/Sigatoka_Proyecto/fotos_originales/sigatoka_severa/IMG_20260104_101916.jpg,2026-01-04 10:19:16,sigatoka_severa_grupo_032,train
+sigatoka_severa,IMG_20260104_101956.jpg,/content/drive/MyDrive/Sigatoka_Proyecto/fotos_originales/sigatoka_severa/IMG_20260104_101956.jpg,2026-01-04 10:19:56,sigatoka_severa_grupo_033,test
+sigatoka_severa,IMG_20260104_102001.jpg,/content/drive/MyDrive/Sigatoka_Proyecto/fotos_originales/sigatoka_severa/IMG_20260104_102001.jpg,2026-01-04 10:20:01,sigatoka_severa_grupo_033,test
+sigatoka_severa,IMG_20260104_102007.jpg,/content/drive/MyDrive/Sigatoka_Proyecto/fotos_originales/sigatoka_severa/IMG_20260104_102007.jpg,2026-01-04 10:20:07,sigatoka_severa_grupo_033,test
+sigatoka_severa,IMG_20260104_102016.jpg,/content/drive/MyDrive/Sigatoka_Proyecto/fotos_originales/sigatoka_severa/IMG_20260104_102016.jpg,2026-01-04 10:20:16,sigatoka_severa_grupo_033,test
+sigatoka_severa,IMG_20260104_102020.jpg,/content/drive/MyDrive/Sigatoka_Proyecto/fotos_originales/sigatoka_severa/IMG_20260104_102020.jpg,2026-01-04 10:20:20,sigatoka_severa_grupo_033,test
+sigatoka_severa,IMG_20260104_102023.jpg,/content/drive/MyDrive/Sigatoka_Proyecto/fotos_originales/sigatoka_severa/IMG_20260104_102023.jpg,2026-01-04 10:20:23,sigatoka_severa_grupo_033,test
+sigatoka_severa,IMG_20260104_102947.jpg,/content/drive/MyDrive/Sigatoka_Proyecto/fotos_originales/sigatoka_severa/IMG_20260104_102947.jpg,2026-01-04 10:29:47,sigatoka_severa_grupo_034,train
+sigatoka_severa,IMG_20260104_102951.jpg,/content/drive/MyDrive/Sigatoka_Proyecto/fotos_originales/sigatoka_severa/IMG_20260104_102951.jpg,2026-01-04 10:29:51,sigatoka_severa_grupo_034,train
+sigatoka_severa,IMG_20260104_102955.jpg,/content/drive/MyDrive/Sigatoka_Proyecto/fotos_originales/sigatoka_severa/IMG_20260104_102955.jpg,2026-01-04 10:29:55,sigatoka_severa_grupo_034,train
+sigatoka_severa,IMG_20260104_103143.jpg,/content/drive/MyDrive/Sigatoka_Proyecto/fotos_originales/sigatoka_severa/IMG_20260104_103143.jpg,2026-01-04 10:31:43,sigatoka_severa_grupo_035,train
+sigatoka_severa,IMG_20260104_103151.jpg,/content/drive/MyDrive/Sigatoka_Proyecto/fotos_originales/sigatoka_severa/IMG_20260104_103151.jpg,2026-01-04 10:31:51,sigatoka_severa_grupo_035,train
+sigatoka_severa,IMG_20260104_103154.jpg,/content/drive/MyDrive/Sigatoka_Proyecto/fotos_originales/sigatoka_severa/IMG_20260104_103154.jpg,2026-01-04 10:31:54,sigatoka_severa_grupo_035,train
+sigatoka_severa,IMG_20260104_104020.jpg,/content/drive/MyDrive/Sigatoka_Proyecto/fotos_originales/sigatoka_severa/IMG_20260104_104020.jpg,2026-01-04 10:40:20,sigatoka_severa_grupo_036,test
+sigatoka_severa,IMG_20260104_104027.jpg,/content/drive/MyDrive/Sigatoka_Proyecto/fotos_originales/sigatoka_severa/IMG_20260104_104027.jpg,2026-01-04 10:40:27,sigatoka_severa_grupo_036,test
+sigatoka_severa,IMG_20260104_104030.jpg,/content/drive/MyDrive/Sigatoka_Proyecto/fotos_originales/sigatoka_severa/IMG_20260104_104030.jpg,2026-01-04 10:40:30,sigatoka_severa_grupo_036,test

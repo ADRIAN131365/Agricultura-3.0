@@ -1,0 +1,36 @@
+name: sigatoka_ai
+description: Aplicación móvil offline para detección de Sigatoka Negra en hojas de plátano verde.
+publish_to: 'none'
+
+version: 1.1.0+2
+
+environment:
+  sdk: ">=3.10.0 <4.0.0"
+  flutter: ">=3.38.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  camera: ^0.12.0+2
+  cupertino_icons: ^1.0.8
+  image: 4.8.0
+  image_picker: ^1.2.3
+  path_provider: ^2.1.6
+  shared_preferences: ^2.5.5
+  tflite_flutter: ^0.12.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/modelo_sigatoka.tflite
+    - assets/labels.txt
+    - assets/validador_hoja.tflite
+    - assets/labels_validador.txt
+    - assets/validador_config.json

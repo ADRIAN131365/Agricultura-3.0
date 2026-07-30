@@ -1,0 +1,21 @@
+{
+  "nombre": "Sigatoka_MobileNetV2_Inferencia",
+  "arquitectura": "MobileNetV2 con fine-tuning",
+  "entrada": {
+    "shape": [1, 224, 224, 3],
+    "dtype": "float32",
+    "rango_esperado": "0..255 RGB",
+    "normalizacion": "incluida dentro del modelo: x / 127.5 - 1"
+  },
+  "salida": {
+    "shape": [1, 3],
+    "dtype": "float32",
+    "activacion": "softmax",
+    "labels_en_orden": [
+      "sano",
+      "sigatoka_moderada",
+      "sigatoka_severa"
+    ]
+  },
+  "nota_flutter": "Enviar los canales RGB como float32 en rango 0..255. No dividir nuevamente para 255 porque el modelo ya contiene la normalizacion."
+}

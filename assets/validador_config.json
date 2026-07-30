@@ -1,0 +1,16 @@
+{
+  "input_width": 224,
+  "input_height": 224,
+  "input_channels": 3,
+  "input_dtype": "<class 'numpy.float32'>",
+  "output_shape": [
+    1,
+    2
+  ],
+  "labels": [
+    "no_hoja",
+    "hoja_platano"
+  ],
+  "threshold_hoja": 0.7,
+  "threshold_incierto": 0.55
+}
